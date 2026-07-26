@@ -1,0 +1,363 @@
+[
+  {
+    "subject_id": 101,
+    "department_id": 1,
+    "subject_name": "Advanced Calculus",
+    "staff_count": 3
+  },
+  {
+    "subject_id": 102,
+    "department_id": 2,
+    "subject_name": "General Science Lab",
+    "staff_count": 4
+  },
+  {
+    "subject_id": 103,
+    "department_id": 3,
+    "subject_name": "English Literature 101",
+    "staff_count": 2
+  },
+  {
+    "subject_id": 104,
+    "department_id": 4,
+    "subject_name": "Modern World History",
+    "staff_count": 3
+  },
+  {
+    "subject_id": 105,
+    "department_id": 5,
+    "subject_name": "Introduction to Computer Science",
+    "staff_count": 5
+  },
+  {
+    "subject_id": 106,
+    "department_id": 6,
+    "subject_name": "Beginning Foreign Languages",
+    "staff_count": 2
+  },
+  {
+    "subject_id": 107,
+    "department_id": 7,
+    "subject_name": "Fine Arts Appreciation",
+    "staff_count": 1
+  },
+  {
+    "subject_id": 108,
+    "department_id": 8,
+    "subject_name": "Physical Education Fundamentals",
+    "staff_count": 4
+  },
+  {
+    "subject_id": 109,
+    "department_id": 9,
+    "subject_name": "Social Studies & Civics",
+    "staff_count": 2
+  },
+  {
+    "subject_id": 110,
+    "department_id": 10,
+    "subject_name": "Physical Geography",
+    "staff_count": 2
+  },
+  {
+    "subject_id": 111,
+    "department_id": 11,
+    "subject_name": "Principles of Economics",
+    "staff_count": 3
+  },
+  {
+    "subject_id": 112,
+    "department_id": 12,
+    "subject_name": "Music Theory and History",
+    "staff_count": 1
+  },
+  {
+    "subject_id": 113,
+    "department_id": 13,
+    "subject_name": "Introduction to Drama",
+    "staff_count": 2
+  },
+  {
+    "subject_id": 114,
+    "department_id": 14,
+    "subject_name": "Classical Philosophy",
+    "staff_count": 2
+  },
+  {
+    "subject_id": 115,
+    "department_id": 15,
+    "subject_name": "General Biology",
+    "staff_count": 4
+  },
+  {
+    "subject_id": 116,
+    "department_id": 16,
+    "subject_name": "Introduction to Chemistry",
+    "staff_count": 3
+  },
+  {
+    "subject_id": 117,
+    "department_id": 17,
+    "subject_name": "Fundamentals of Physics",
+    "staff_count": 3
+  },
+  {
+    "subject_id": 118,
+    "department_id": 18,
+    "subject_name": "Introduction to Political Science",
+    "staff_count": 2
+  },
+  {
+    "subject_id": 119,
+    "department_id": 19,
+    "subject_name": "Principles of Sociology",
+    "staff_count": 2
+  },
+  {
+    "subject_id": 120,
+    "department_id": 20,
+    "subject_name": "Introductory Psychology",
+    "staff_count": 3
+  },
+  {
+    "subject_id": 121,
+    "department_id": 21,
+    "subject_name": "Introduction to Environmental Science",
+    "staff_count": 2
+  },
+  {
+    "subject_id": 122,
+    "department_id": 22,
+    "subject_name": "Introductory Statistics",
+    "staff_count": 3
+  },
+  {
+    "subject_id": 123,
+    "department_id": 23,
+    "subject_name": "Principles of Journalism",
+    "staff_count": 2
+  },
+  {
+    "subject_id": 124,
+    "department_id": 24,
+    "subject_name": "Graphic Design Foundations",
+    "staff_count": 2
+  },
+  {
+    "subject_id": 125,
+    "department_id": 25,
+    "subject_name": "Business Administration Principles",
+    "staff_count": 4
+  },
+  {
+    "subject_id": 126,
+    "department_id": 26,
+    "subject_name": "Introductory Accounting",
+    "staff_count": 2
+  },
+  {
+    "subject_id": 127,
+    "department_id": 27,
+    "subject_name": "Principles of Marketing",
+    "staff_count": 3
+  },
+  {
+    "subject_id": 128,
+    "department_id": 28,
+    "subject_name": "Introduction to Finance",
+    "staff_count": 3
+  },
+  {
+    "subject_id": 129,
+    "department_id": 29,
+    "subject_name": "Cultural Anthropology",
+    "staff_count": 2
+  },
+  {
+    "subject_id": 130,
+    "department_id": 30,
+    "subject_name": "Introductory Astronomy",
+    "staff_count": 2
+  },
+  {
+    "subject_id": 131,
+    "department_id": 1,
+    "subject_name": "Linear Algebra",
+    "staff_count": 2
+  },
+  {
+    "subject_id": 132,
+    "department_id": 2,
+    "subject_name": "Advanced Laboratory Techniques",
+    "staff_count": 3
+  },
+  {
+    "subject_id": 133,
+    "department_id": 3,
+    "subject_name": "Creative Writing",
+    "staff_count": 2
+  },
+  {
+    "subject_id": 134,
+    "department_id": 4,
+    "subject_name": "Ancient Civilizations",
+    "staff_count": 2
+  },
+  {
+    "subject_id": 135,
+    "department_id": 5,
+    "subject_name": "Data Structures & Algorithms",
+    "staff_count": 4
+  },
+  {
+    "subject_id": 136,
+    "department_id": 6,
+    "subject_name": "Intermediate Conversational Spanish",
+    "staff_count": 2
+  },
+  {
+    "subject_id": 137,
+    "department_id": 7,
+    "subject_name": "Studio Painting and Drawing",
+    "staff_count": 2
+  },
+  {
+    "subject_id": 138,
+    "department_id": 8,
+    "subject_name": "Advanced Fitness and Nutrition",
+    "staff_count": 3
+  },
+  {
+    "subject_id": 139,
+    "department_id": 9,
+    "subject_name": "Global Political Systems",
+    "staff_count": 2
+  },
+  {
+    "subject_id": 140,
+    "department_id": 10,
+    "subject_name": "Human Geography",
+    "staff_count": 2
+  },
+  {
+    "subject_id": 141,
+    "department_id": 11,
+    "subject_name": "Microeconomic Analysis",
+    "staff_count": 3
+  },
+  {
+    "subject_id": 142,
+    "department_id": 12,
+    "subject_name": "Orchestral Performance",
+    "staff_count": 1
+  },
+  {
+    "subject_id": 143,
+    "department_id": 13,
+    "subject_name": "Acting Techniques and Improvisation",
+    "staff_count": 2
+  },
+  {
+    "subject_id": 144,
+    "department_id": 14,
+    "subject_name": "Ethics and Contemporary Society",
+    "staff_count": 2
+  },
+  {
+    "subject_id": 145,
+    "department_id": 15,
+    "subject_name": "Molecular Genetics",
+    "staff_count": 3
+  },
+  {
+    "subject_id": 146,
+    "department_id": 16,
+    "subject_name": "Organic Chemistry I",
+    "staff_count": 3
+  },
+  {
+    "subject_id": 147,
+    "department_id": 17,
+    "subject_name": "Quantum Physics Foundations",
+    "staff_count": 2
+  },
+  {
+    "subject_id": 148,
+    "department_id": 18,
+    "subject_name": "International Relations Theory",
+    "staff_count": 2
+  },
+  {
+    "subject_id": 149,
+    "department_id": 19,
+    "subject_name": "Urban Sociology and Culture",
+    "staff_count": 2
+  },
+  {
+    "subject_id": 150,
+    "department_id": 20,
+    "subject_name": "Cognitive and Behavioral Psychology",
+    "staff_count": 3
+  },
+  {
+    "subject_id": 151,
+    "department_id": 21,
+    "subject_name": "Ecology and Climate Change",
+    "staff_count": 2
+  },
+  {
+    "subject_id": 152,
+    "department_id": 22,
+    "subject_name": "Probability and Mathematical Statistics",
+    "staff_count": 3
+  },
+  {
+    "subject_id": 153,
+    "department_id": 23,
+    "subject_name": "Investigative Reporting",
+    "staff_count": 1
+  },
+  {
+    "subject_id": 154,
+    "department_id": 24,
+    "subject_name": "Typography and Digital Layout",
+    "staff_count": 2
+  },
+  {
+    "subject_id": 155,
+    "department_id": 25,
+    "subject_name": "Strategic Corporate Management",
+    "staff_count": 4
+  },
+  {
+    "subject_id": 156,
+    "department_id": 26,
+    "subject_name": "Managerial Accounting",
+    "staff_count": 2
+  },
+  {
+    "subject_id": 157,
+    "department_id": 27,
+    "subject_name": "Consumer Behavior and Marketing",
+    "staff_count": 3
+  },
+  {
+    "subject_id": 158,
+    "department_id": 28,
+    "subject_name": "Corporate Finance Theory",
+    "staff_count": 3
+  },
+  {
+    "subject_id": 159,
+    "department_id": 29,
+    "subject_name": "Archaeological Methods",
+    "staff_count": 2
+  },
+  {
+    "subject_id": 160,
+    "department_id": 30,
+    "subject_name": "Observational Astronomy",
+    "staff_count": 2
+  }
+]
+

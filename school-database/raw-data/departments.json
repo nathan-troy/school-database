@@ -1,0 +1,122 @@
+[
+  {
+    "department_id": 1,
+    "department_name": "Mathematics"
+  },
+  {
+    "department_id": 2,
+    "department_name": "Science"
+  },
+  {
+    "department_id": 3,
+    "department_name": "English Literature"
+  },
+  {
+    "department_id": 4,
+    "department_name": "History"
+  },
+  {
+    "department_id": 5,
+    "department_name": "Computer Science"
+  },
+  {
+    "department_id": 6,
+    "department_name": "Foreign Languages"
+  },
+  {
+    "department_id": 7,
+    "department_name": "Fine Arts"
+  },
+  {
+    "department_id": 8,
+    "department_name": "Physical Education"
+  },
+  {
+    "department_id": 9,
+    "department_name": "Social Studies"
+  },
+  {
+    "department_id": 10,
+    "department_name": "Geography"
+  },
+  {
+    "department_id": 11,
+    "department_name": "Economics"
+  },
+  {
+    "department_id": 12,
+    "department_name": "Music"
+  },
+  {
+    "department_id": 13,
+    "department_name": "Drama"
+  },
+  {
+    "department_id": 14,
+    "department_name": "Philosophy"
+  },
+  {
+    "department_id": 15,
+    "department_name": "Biology"
+  },
+  {
+    "department_id": 16,
+    "department_name": "Chemistry"
+  },
+  {
+    "department_id": 17,
+    "department_name": "Physics"
+  },
+  {
+    "department_id": 18,
+    "department_name": "Political Science"
+  },
+  {
+    "department_id": 19,
+    "department_name": "Sociology"
+  },
+  {
+    "department_id": 20,
+    "department_name": "Psychology"
+  },
+  {
+    "department_id": 21,
+    "department_name": "Environmental Science"
+  },
+  {
+    "department_id": 22,
+    "department_name": "Statistics"
+  },
+  {
+    "department_id": 23,
+    "department_name": "Journalism"
+  },
+  {
+    "department_id": 24,
+    "department_name": "Graphic Design"
+  },
+  {
+    "department_id": 25,
+    "department_name": "Business Administration"
+  },
+  {
+    "department_id": 26,
+    "department_name": "Accounting"
+  },
+  {
+    "department_id": 27,
+    "department_name": "Marketing"
+  },
+  {
+    "department_id": 28,
+    "department_name": "Finance"
+  },
+  {
+    "department_id": 29,
+    "department_name": "Anthropology"
+  },
+  {
+    "department_id": 30,
+    "department_name": "Astronomy"
+  }
+]
